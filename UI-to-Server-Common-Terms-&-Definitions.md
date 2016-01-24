@@ -9,6 +9,7 @@ Data needed:
 - For each project, the latest status received
 - For each latest status received, the date 
 - For each project, the manager's ID/Name
+- Provide Firoozeh a way (action click) which passes the ProjectID OR Project Name which she will use to retrieve the data from AccessServer (this is Craig's part)
 
 **Project Status**: This UI shows a project and a list of statuses as well as the christmas tree lights showing which phases has been started or not started.<br>
 Data needed: All the statuses associated with a project.
