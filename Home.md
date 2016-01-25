@@ -1,4 +1,4 @@
-Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello](http://www.trello.com)to track our sprints. Please ask [Firoozeh](mailto:mehrikal@seattleu.edu) for access to Trello.
+Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello](http://www.trello.com) to track our sprints. Please ask [Firoozeh](mailto:mehrikal@seattleu.edu) for access to our Trello project.
 
 * Our next meeting is on WEDNESDAY, January 27, 2016 at 6pm.
 * Next integration session will be on SUNDAY, February 7, 2016, time TBD.
