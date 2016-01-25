@@ -9,5 +9,4 @@ Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello]
 2. Hasnath showed us how she has successfully created a log in on her local account and stressed that we need to focus an integration session to provide her with a working UI and Controller for her to proceed.
 3. Firoozeh has identified functions that she needs from Craig and they are listed here: https://github.com/CADTraveller/MSEProj01/wiki/UI-to-Server-Common-Terms-&-Definitions
 4. Laura needs to figure out how to send an action to Firoozeh's control classes to filter out more specific information and provide Hasnath a UI for her to log in.
-5. Craig will have new development data returning shortly, worked on that some this afternoon. The current Json files are out of date with respect to their format.
-
+5. New sample data is live and online, all AccessService methods are up and running with the exception of Async methods.
