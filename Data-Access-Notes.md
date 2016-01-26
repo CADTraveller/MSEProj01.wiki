@@ -37,9 +37,16 @@ Here are a couple of examples of how to use DataService. Note that each method h
     List<string> ProjectNames = dataWorker.GetAllProjectNamesForVertical(Verticals.Membership_Solutions); 
 
 ### Get a list of StatusUpdates for a particular Project and Phase
-`
+
     using DataService;
     using StatusUpdateModel;
-`    
+
+    AccessService dataWorker = new AccessService();
+    string projectID = _projectUpdate.ProjectID;//__this could come from anywhere, depends on your situation
+    List<StatusUpdate> updates = await dataWorker.GetAllUpdatesForProjectPhaseAsynch(projectID, Phases.Startup);
+
+Note that you can get the readable string of an Enum entry with ToString();
+    `string phaseName = Phases.Macro_Design.ToString();`
+  
 
 
