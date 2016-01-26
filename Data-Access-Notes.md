@@ -47,7 +47,7 @@ Here are a couple of examples of how to use DataService. Note that each method h
 
 Note that you can get the readable string of an Enum entry with ToString();
 
-    `string phaseName = Phases.Macro_Design.ToString();`
+    string phaseName = Phases.Macro_Design.ToString();
   
 
 
