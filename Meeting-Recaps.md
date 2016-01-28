@@ -1,19 +1,20 @@
 A summary of our meeting recaps
 #1/27/2016
 <li>What we did: We demo'ed our working happy path from Craig's Data Access class to Firoozeh's Controller classes to Laura's Angular UI which shows a list of Projects. If you access Github, you can see it working on ProjectList.cshtml. Jayasree showed her email adapter to the group. Hasnath showed us how she has successfully created a log in on her local account and stressed that we need to focus an integration session to provide her with a working UI and Controller for her to proceed.
-<li>What we accomplished: We established next steps for the project
+<li>What we accomplished: We reiterated requirements needed to be complete for our first demo to Lee
 <li>What we will do:
-Firoozeh will provide Laura data as per https://github.com/CADTraveller/MSEProj01/wiki/UI-to-Server-Common-Terms-&-Definitions
-    Laura needs to figure out how to send an action to Firoozeh's control classes to filter out more specific information and provide Hasnath a UI for her to log in.
-    New sample data is live and online, all AccessService methods are up and running with the exception of Async methods.
+Firoozeh will provide Laura data as per https://github.com/CADTraveller/MSEProj01/wiki/UI-to-Server-Common-Terms-&-Definitions<br>
+    Laura needs to figure out how to send an action to Firoozeh's control classes to filter out more specific information and provide Hasnath a UI for her to log in.<br>
+Hasnath and Firoozeh and Laura needs to work together to incorporate authentication<br>
+Jayasree and Firoozeh and Craig needs to work together to incorporate an email into the system<br>
 
 #1/20/2016
 <li>What we did:
 We did a short demo of our software
 <li>What we accomplished:
-Professor Hilerio clarified his expectations for our group.
+Professor Hilerio clarified his expectations for our group. He identified goals for our first demo for Lee.
 <li>What we will do:
-Apply Professor Hilerio's suggestions to our project. 
+Meet on Sunday for our first integration session and complete one happy path scenario.
 #1/13/2016
 <li>What we did:
 We discuss our project status via Trello and how we explored our new technologies
