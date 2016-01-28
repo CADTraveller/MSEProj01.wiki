@@ -1,7 +1,6 @@
 Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello](http://www.trello.com) to track our sprints. Please ask [Firoozeh](mailto:mehrikal@seattleu.edu) for access to our Trello project.
-
-* Our next meeting is on WEDNESDAY, January 27, 2016 at 6pm.
-* Next integration session will be on SUNDAY, February 7, 2016, time TBD.
+* Next integration session will be on SUNDAY, February 7, 2016, from 8am-12pm. The first two hours will be working on getting Jayasree's email adapter working with Firoozeh's controller.
+* Our next meeting is on WEDNESDAY, February 3rd, 2016 at 6pm.
 * First demo with Lee is UNSCHEDULED
 
 ### 1/24/2015:
