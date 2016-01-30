@@ -1,0 +1,45 @@
+## Authentication Methods
+
+### bool AddUser(string email)
+This method simply records a new user in the database. It returns true if it succeeds, false if something goes wrong.
+
+### bool IsUserAuthorized(string email)
+Checcks to see if the user (email) is registered with the system, returns true if the user was found, else false.
+
+### int GetUserRole(string email)
+Returns an integer representing the assigned user role. 
+* -1: User not found
+* 0: top level user
+* 1: slightly less privleges
+* 2: Lowly, barely allowed user
+
+### bool UpdateUserRole(string email, int newUserRole)
+Used to set the privlege level of a user. If this method is not called, AddUser defaults the Role to 0. Returns true or false indicating success or failure.
+
+### bool DeleteUser(string email)
+Obvious, returns true or false indicating success.
+
+### bool UpdateUserEmail(string oldEmail, string newEmail)
+Users are stored internally with a unique identifier. Their recorded email can be changed. This currently has little utility, but is available for future development
+
+
+## Status Update & Project Methods
+
+### bool? RecordStatusUpdate(List<StatusUpdate> updates)
+Takes a list of StatusUpdate objects and records them in the database. Returns null if list is empty, true if recording succeeded, false if something goes wrong.
+
+### List<StatusUpdate> GetAllUpdatesFOrProjectPhase(string projectID, int phaseID)
+Returns a list of all recorded updates for a particular project and phase. Note that the enum Phases can be used to indicate the PhaseID.
+
+### List<Project> GetAllProjectNames()
+Returns a list of all recorded Projects as StatusUpdatesModel.Project objects.
+
+### List<StatusUpdate> GetAllUpdatesForProject(string projectID)
+Returns all existing StatusUpdates for a particular project.
+
+### List<Project> GetAllProjectsForVertical(int verticalID)
+Returns a list of all of the Projects that exist for a particular Vertical. Note that the enum Verticals can be used to indicate the VerticalID.
+
+
+    
+    
