@@ -3,7 +3,7 @@ Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello]
 * Our next meeting is on WEDNESDAY, February 10th, 2016 at 6pm.
 * First demo with Lee is UNSCHEDULED
 
-### 1/31/2016:
-1. We can now view a list of Verticals, filter it by Projects, view a specific Project's status updates, and view a single data point for an email.
-2. Firoozeh is working on the LoginController to work with Hasnath's OWA system and Laura's UI.
-3. You can view it here: https://localhost:44300/dashboard/index.html
+### 2/3/2016:
+1. We can now [view](https://localhost:44300/dashboard/index.html#/DashboardCtrl) a list of Verticals, filter it by Projects, view a specific Project's status updates, and view a single data point for an email.
+2. Jayasree's email adapter can now access Firoozeh's controller. She will check in her code later today.
+3. Craig rewrote all the JSON Generator code which pumps out perfectly matched JSON for our project. He also uploaded our database to the cloud.
