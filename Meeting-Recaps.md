@@ -1,10 +1,17 @@
 A summary of our meeting recaps
+#2/3/2016
+<li>What we did: We demo'ed our working code: Craig's database & cloud interactions with the data access class to Firoozeh's controller classes to Laura's UI and showed a project being tracked from the vertical to the exact email. Jayasree's email adapter now sends emails to Firoozeh's controller, however it does not send a valid json object yet. Hasnath has worked on the login however the URL does not work from the UI side.
+<li> What we accomplished: We determined what our next steps are.
+<li> What we will do:
+Laura: Implement bootstrap with angular js directive<br>
+Hasnath, Firoozeh, and Laura will integrate the login UI on Sunday<br>
+Jayasree will work on sending a valid JSON into the database.
 #1/27/2016
 <li>What we did: We demo'ed our working happy path from Craig's Data Access class to Firoozeh's Controller classes to Laura's Angular UI which shows a list of Projects. If you access Github, you can see it working on ProjectList.cshtml. Jayasree showed her email adapter to the group. Hasnath showed us how she has successfully created a log in on her local account and stressed that we need to focus an integration session to provide her with a working UI and Controller for her to proceed.
 <li>What we accomplished: We reiterated requirements needed to be complete for our first demo to Lee
 <li>What we will do:
 Firoozeh will provide Laura data as per https://github.com/CADTraveller/MSEProj01/wiki/UI-to-Server-Common-Terms-&-Definitions<br>
-    Laura needs to figure out how to send an action to Firoozeh's control classes to filter out more specific information and provide Hasnath a UI for her to log in.<br>
+    Laura needs to figure out how to send an action to Firoozeh's control classes to filter out more specific information and provide Hasnath a UI for her to log in. This must all be done client side.<br>
 Hasnath and Firoozeh and Laura needs to work together to incorporate authentication<br>
 Jayasree and Firoozeh and Craig needs to work together to incorporate an email into the system<br>
 
