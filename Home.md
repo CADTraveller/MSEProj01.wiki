@@ -1,5 +1,5 @@
 Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello](http://www.trello.com) to track our sprints. Please ask [Firoozeh](mailto:mehrikal@seattleu.edu) for access to our Trello project.
-* Next integration session will be on SUNDAY, February 7, 2016, from 8am-12pm. The first two hours will be working on getting Jayasree's email adapter working with Firoozeh's controller.
+* Next integration session will be on SUNDAY, February 7, 2016, time TBD at Hasnath's home. She will let us know by Friday if we need to meet up.
 * Our next meeting is on WEDNESDAY, February 10th, 2016 at 6pm.
 * First demo with Lee is UNSCHEDULED
 
@@ -9,4 +9,4 @@ Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello]
 3. Craig rewrote all the JSON Generator code which pumps out perfectly matched JSON for our project. He also uploaded our database to the cloud.
 
 ### Coming up: 
-We will have Login working soon. Stay tuned!
+We will have Login working during the next iteration.
