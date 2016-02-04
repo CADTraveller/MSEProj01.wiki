@@ -1,11 +1,13 @@
 A summary of our meeting recaps
 #2/3/2016
-<li>What we did: <br>We demo'ed our working code: Craig's database & cloud interactions with the data access class to Firoozeh's controller classes to Laura's UI and showed a project being tracked from the vertical to the exact email. Jayasree's email adapter now sends emails to Firoozeh's controller, however it does not send a valid json object yet. Hasnath has worked on the login however the URL does not work from the UI side.
+<li>What we did: <br>We demo'ed our working code: Craig's database & cloud interactions with the data access class to Firoozeh's controller classes to Laura's UI and showed a project being tracked from the vertical to the exact email. Jayasree's email adapter now sends emails to Firoozeh's controller, however it does not send a valid json object yet - but she is very very close. Hasnath has worked on the login however the URL does not work from the UI side.
 <li> What we accomplished: <br> We learned how the AngularJS Router works as opposed to the server Router. 
 <li> What we will do:<br>
 Laura: Implement bootstrap with angular js directive<br>
-Hasnath, Firoozeh, and Laura will integrate the login UI on Sunday<br>
-Jayasree will work on sending a valid JSON into the database.
+Firoozeh will figure out if she can add a new Controller<br>
+Hasnath, Firoozeh, and Laura will integrate the login UI on Sunday if needed<br>
+Jayasree will work on sending a valid JSON into the database. If she needs help, she will contact Craig.<br>
+Craig: Since he has been too efficient with getting his work done, he might be uploading our code to Azure.
 #1/27/2016
 <li>What we did: We demo'ed our working happy path from Craig's Data Access class to Firoozeh's Controller classes to Laura's Angular UI which shows a list of Projects. If you access Github, you can see it working on ProjectList.cshtml. Jayasree showed her email adapter to the group. Hasnath showed us how she has successfully created a log in on her local account and stressed that we need to focus an integration session to provide her with a working UI and Controller for her to proceed.
 <li>What we accomplished: We reiterated requirements needed to be complete for our first demo to Lee
