@@ -1,7 +1,7 @@
 A summary of our meeting recaps
 #2/3/2016
 <li>What we did: <br>We demo'ed our working code: Craig's database & cloud interactions with the data access class to Firoozeh's controller classes to Laura's UI and showed a project being tracked from the vertical to the exact email. Jayasree's email adapter now sends emails to Firoozeh's controller, however it does not send a valid json object yet. Hasnath has worked on the login however the URL does not work from the UI side.
-<li> What we accomplished: <br>We determined what our next steps are.
+<li> What we accomplished: <br> We learned how the AngularJS Router works as opposed to the server Router. 
 <li> What we will do:<br>
 Laura: Implement bootstrap with angular js directive<br>
 Hasnath, Firoozeh, and Laura will integrate the login UI on Sunday<br>
