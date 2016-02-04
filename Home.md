@@ -8,5 +8,5 @@ Welcome to the MSEProj01 wiki! Latest notes will be listed here. We use [Trello]
 2. Jayasree's email adapter can now access Firoozeh's controller. She will check in her code later today.
 3. Craig rewrote all the JSON Generator code which pumps out perfectly matched JSON for our project. He also uploaded our database to the cloud.
 <br><br>
-###Coming up: 
+### Coming up: 
 We will have Login working soon. Stay tuned!
