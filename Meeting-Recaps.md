@@ -3,7 +3,7 @@ A summary of our meeting recaps
 <li>What we did: We reviewed our accomplishments over the past week and did a live integration session with Professor Hilerio.
 <li>What we accomplished: We outlined what our next steps are for the following week and for the demo, Jayasree's email adapter now works, and Firoozeh got the login to work.
 <li>What we will do:<br>
-- Firoozeh will send out a request to the customer for a demo session<br>
+- Firoozeh will send out a request to the sponsor for a demo session<br>
 - Craig will work on integrating unique Project ID's into the data access layer<br>
 - Laura will implement Bootstrap's UI<br>
 - Jayasree will continue testing the Email Adapter.
