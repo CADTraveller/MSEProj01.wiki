@@ -1,4 +1,12 @@
 A summary of our meeting recaps
+#2/10/2016
+<li>What we did: We reviewed our accomplishments over the past week and did a live integration session with Professor Hilerio.
+<li>What we accomplished: We outlined what our next steps are for the following week and for the demo, Jayasree's email adapter now works, and Firoozeh got the login to work.
+<li>What we will do:<br>
+- Firoozeh will send out a request to the customer for a demo session<br>
+- Craig will work on integrating unique Project ID's into the data access layer<br>
+- Laura will implement Bootstrap's UI<br>
+- Jayasree will continue testing the Email Adapter.
 #2/3/2016
 <li>What we did: <br>We demo'ed our working code: Craig's database & cloud interactions with the data access class to Firoozeh's controller classes to Laura's UI and showed a project being tracked from the vertical to the exact email. Jayasree's email adapter now sends emails to Firoozeh's controller, however it does not send a valid json object yet - but she is very very close. Hasnath has worked on the login however the URL does not work from the UI side.
 <li> What we accomplished: <br> We learned how the AngularJS Router works as opposed to the server Router. 
