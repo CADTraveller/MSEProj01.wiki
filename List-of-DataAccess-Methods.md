@@ -40,6 +40,11 @@ Returns all existing StatusUpdates for a particular project.
 ### List<Project> GetAllProjectsForVertical(int verticalID)
 Returns a list of all of the Projects that exist for a particular Vertical. Note that the enum Verticals can be used to indicate the VerticalID.
 
-
+### List<Project> GetProjectIDs(string ProjectName, int VerticalID)
+Returns a list of Project objects which contain ProjectID Guids (among other properties). Both parameters are optional:
+* No ProjectName & No VerticalID will return all Guids on record
+* ProjectName with no VerticalID will return all Projects with that name
+* ProjectName & VerticalID will return all Projects with that name, in that Vertical
+* No ProjectName with VerticalID >= 0 will return all projects in that Vertical
     
     
