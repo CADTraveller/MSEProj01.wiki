@@ -3,7 +3,7 @@ A summary of our meeting recaps
 <li>What we did: We determined the format for our presentation to Lee on Friday
 <li>What we accomplished: We have a format for the presentation and our email adapter is quasi-working
 <li>What we will do:<br>
-- We will meet on Friday and do a presentation for Lee.
+- We will meet on Friday and do a presentation for our sponsor.
 
 #2/10/2016
 <li>What we did: We reviewed our accomplishments over the past week and did a live integration session with Professor Hilerio.
