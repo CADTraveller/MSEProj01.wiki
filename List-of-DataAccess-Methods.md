@@ -31,7 +31,7 @@ Takes a list of StatusUpdate objects and records them in the database. Returns n
     * If the ID is not already recorded a new Project record is created. If no ProjectName is included placeholder text is populated to that field
     * If the ID is already recorded the ProjectName will be updated if the incoming one is different from what’s on record
 * If there is a ProjectName in the update, but no ProjectID
-    * The database is searched for the ProjectName, and it’s ID is retrieved and used for all Updates.
+    * The database is searched for the ProjectName, and the ID is retrieved from the first matching Project.
     * If the ProjectName is not in the database, a new Project is created and a Guid ID is assigned to it.
 
 
