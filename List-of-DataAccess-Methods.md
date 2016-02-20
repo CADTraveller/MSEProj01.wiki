@@ -26,7 +26,14 @@ Users are stored internally with a unique identifier. Their recorded email can b
 ## Status Update & Project Methods
 
 ### bool? RecordStatusUpdate(List<StatusUpdate> updates)
-Takes a list of StatusUpdate objects and records them in the database. Returns null if list is empty, true if recording succeeded, false if something goes wrong.
+Takes a list of StatusUpdate objects and records them in the database. Returns null if list is empty, true if recording succeeded, false if something goes wrong. This method is tolerant of missing ProjectID or missing ProjectName but if neither are present recording fails and false is returned. The logic is:
+* If an ID  is included it is used for Project reference
+** If the ID is not already recorded a new Project record is created. If no ProjectName is included placeholder text is populated to that field
+** If the ID is already recorded the ProjectName will be updated if the incoming one is different from what’s on record
+* If there is a ProjectName in the update, but no ProjectID
+** The database is searched for the ProjectName, and it’s ID is retrieved and used for all Updates.
+** If the ProjectName is not in the database, a new Project is created and a Guid ID is assigned to it.
+
 
 ### List<StatusUpdate> GetAllUpdatesFOrProjectPhase(string projectID, int phaseID)
 Returns a list of all recorded updates for a particular project and phase. Note that the enum Phases can be used to indicate the PhaseID.
@@ -46,5 +53,4 @@ Returns a list of Project objects which contain ProjectID Guids (among other pro
 * ProjectName with no VerticalID will return all Projects with that name
 * ProjectName & VerticalID will return all Projects with that name, in that Vertical
 * No ProjectName with VerticalID >= 0 will return all projects in that Vertical
-    
-    
+   
