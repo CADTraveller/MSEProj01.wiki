@@ -1,9 +1,7 @@
-##ProjectListController
+#ProjectListController
 ##ProjectUpdateController
-##VerticalController
+###VerticalController
 * GetAllVertical()
-use: access to all existance verticals
-Mehtod in AccessDataLayer:List<Vertical> GetAllVerticals()
+access to all existance verticals calling List<Vertical> GetAllVerticals() from AccessData    
 *GetVerticalProjects(int Verticalid)
-use: passing projects by verticalId
-Method in Accessdatalayer:GetAllProjectsForVertical
+ passing projects by verticalId calling GetAllProjectsForVertical from AccessData    
