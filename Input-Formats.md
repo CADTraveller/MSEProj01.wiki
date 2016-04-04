@@ -7,7 +7,9 @@ A legal email has 4 required fields in the subject, and an expected syntax in th
 
 Phases and Verticals are defined as enumerations:
 
+`
 public enum Phases : int
+
     {
         Start_Up = 0,
         Solution_Outline = 1,
@@ -17,7 +19,9 @@ public enum Phases : int
         Deploy = 5,
         Transition_Close = 6
     }
+    
 public enum Verticals : int
+
     {
         Warehouse_Solutions = 0,
         Merchandising_Solutions = 1,
@@ -28,14 +32,16 @@ public enum Verticals : int
         eBusiness_Soluttions = 6,
         Corporate_Solutions = 7
     }
+`
 
 The body syntax is designed to track any desired key:value pair, with colons separating keys and values. Key:Value pairs are separated with pipes.
 
-Key1:Value1|Task:Define new user control for activation status|Environment:N/A
+_Key1:Value1|Task:Define new user control for activation status|Environment:N/A_
 
 Obviously parsing this text would result in 3 key:value pairs. Internally each pair is used to populate an instance of the StatusUpdate class. Although there is some redundant data in this approach, it is simple and directly mirrors the schema of the database. The important Properties of a StatusUpdate instance are as follows:
 
 public partial class StatusUpdate
+
     {
         public System.Guid ProjectID { get; set; }
         public string ProjectName { get; set; }
