@@ -1,4 +1,41 @@
 A summary of our meeting recaps
+
+#5April2016
+In our first full meeting of the Spring quarter we outlined a schedule for our final push, and broke new work into segments which were assigned to team members. In general, we have 8 weeks left before the final presentation; 4 weeks will be aimed at new development, 3 weeks concentrating on testing, then a week for documentation. 
+
+The assignments for the current sprint are: 
+<li>Task 1: Develop new custom adapter 
+- This was assigned to Jayasree in her absence
+- This task is blocked until we have a sample email from Lee
+
+<li>Task 2: Charts to UI
+- Assigned to Craig
+- Suggested start is Verticals (X) vs # of Updates (Y)
+- Suggested tools are highcharts-ng, table-ng
+
+<li>Task 3: Sorted table of Emails(rows) vs Keys(columns)
+- Assigned to Firoozeh
+- Cells would be the recorded values
+
+<li>Task 4: Config file 
+- Assigned to Hasnath
+- This would define authorized users
+- Requires new Web Job/App Service
+- Format and location of file TBD
+
+<li>Task 5: App Authentication
+- Assigned to Laura
+- To provide some security around our REST services
+- At least initially, a simple list of App IDs maintained by the server
+- Currently impacts Excel Add-In
+- Will require new Json format (to contain App ID)
+- Consider coordinating approach with Task #4
+
+<li>Task 6: Automated REST testing
+- Assigned to Jayasree
+- Suggested tools to investigate, Swagger, Mocha
+
+<br>
 #2/17/2016
 <li>What we did: We determined the format for our presentation to Lee on Friday
 <li>What we accomplished: We have a format for the presentation and our email adapter is quasi-working
