@@ -53,4 +53,9 @@ Returns a list of Project objects which contain ProjectID Guids (among other pro
 * ProjectName with no VerticalID will return all Projects with that name
 * ProjectName & VerticalID will return all Projects with that name, in that Vertical
 * No ProjectName with VerticalID >= 0 will return all projects in that Vertical
+
+### List<StatusUpdate> GetUpdatesForKey(string updateKey, Guid? projectID = null, int phaseID = -1, bool getOnlyLatest = false)
+Returns a list of status updates which contain a particular key. The other arguments projectID and phaseID are optional. If a projectID is specified, only StatusUpdates from that project are returned. Ditto for the phaseID, if one is specified then only updates for that phase are returned.
+
+getOnlyLates should be self-explanatory
    
