@@ -22,6 +22,12 @@ Obvious, returns true or false indicating success.
 ### bool UpdateUserEmail(string oldEmail, string newEmail)
 Users are stored internally with a unique identifier. Their recorded email can be changed. This currently has little utility, but is available for future development
 
+### bool UpdateUserEmail(Guid userID, string newEmail)
+Update the stored email for a user specified by the Guid ID. Returns false if the specified ID is not found, else returns true.
+
+### Guid GetUserID(string email)
+Returns the Guid ID for the specified email. If the user is not found, Guid.Empty is returned.
+
 
 ## Status Update & Project Methods
 
