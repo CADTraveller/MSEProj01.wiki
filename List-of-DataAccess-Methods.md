@@ -40,6 +40,11 @@ Takes a list of StatusUpdate objects and records them in the database. Returns n
     * The database is searched for the ProjectName, and the ID is retrieved from the first matching Project.
     * If the ProjectName is not in the database, a new Project is created and a Guid ID is assigned to it.
 
+### bool UpdateProjectUpdatePhase(StatusUpdate update, int newPhaseId)
+Working from the supplied reference update this methods finds all StatusUpdates that came in from the related ProjectUpdate and write the new PhaseID to them. If the arguments aren't legal false is returned
+
+### bool UpdateProjectVertical(int newVerticalID, Guid? projectID = null, string projectName = "")
+Used to assign an existing Project to a new Vertical. "projectID" and "projectName" are both optional but if neither are supplied the method fails and returns false. If no Project with this ID and/or Name is found false is returned, else the VerticalID entry for the Project is updated in the Projects table and true is returned.
 
 ### List<StatusUpdate> GetAllUpdatesFOrProjectPhase(string projectID, int phaseID)
 Returns a list of all recorded updates for a particular project and phase. Note that the enum Phases can be used to indicate the PhaseID.
