@@ -1,4 +1,6 @@
-Currently (April 4 2016) status updates can be passed to the system via 2 methods, emails and REST POST calls. 
+## This article is now obsolete, 5/8/16 cc
+
+ Currently (April 4 2016) status updates can be passed to the system via 2 methods, emails and REST POST calls. 
 
 ## Email Format
 A legal email has 4 required fields in the subject, and an expected syntax in the body.  The required fields (ProjectID,  PhaseID, VerticalID, and ProjectName) are all placed in the subject, in that order, separated by a pipe |. So this would be a legal email subject:
