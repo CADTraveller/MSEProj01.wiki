@@ -1,4 +1,4 @@
-## This article is now obsolete, May 8, 2016 cc
+# This article is now obsolete, May 8, 2016 cc
 
  Currently (April 4 2016) status updates can be passed to the system via 2 methods, emails and REST POST calls. 
 
